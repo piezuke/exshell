@@ -16,7 +16,7 @@ void execute_cmd(void) {
 }
 
 void exsh(void) {
-  printf(">> ");
+  printf("()> ");
   if (!getcmd()) {
     invalid_cmd();
     return;

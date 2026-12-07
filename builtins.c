@@ -35,6 +35,8 @@ void type(void) {
   while (curr != NULL) {
     if (isbuiltin(curr->data) != -1)
       printf("%s is shell builtin\n", curr->data);
+    else if (isSystemeExec(curr->data) != -1)
+      printf("%s is a system command", cmd->data);
     else
       printf("%s is not a shell builtin\n", curr->data);
     curr = curr->next;
